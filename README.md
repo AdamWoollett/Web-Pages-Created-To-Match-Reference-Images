@@ -27,3 +27,6 @@ Web-Pages-Created-To-Match-Reference-Images/
 ├─ index.html                                 # Landing page.
 └─ style.css                                  # Styling for the site.
 ```
+
+## Installation
+The project files can be downloaded as-is, and the website can be launched by opening index.html in a web browser.
