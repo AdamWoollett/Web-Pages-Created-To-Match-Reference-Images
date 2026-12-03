@@ -16,48 +16,14 @@ A preview of what this project looks like when deployed can be viewed on Vercel 
 ```
 Web-Pages-Created-To-Match-Reference-Images/
 └─Fonts/                                      # Font family used for the page.
-├    └─Roboto/
-├        ├─ Roboto-Black.ttf
-├        ├─ Roboto-BlackItalic.ttf
-├        ├─ Roboto-Bold.ttf
-├        ├─ Roboto-BoldItalic.ttf
-├        ├─ Roboto-Italic.ttf
-├        ├─ Roboto-Light.ttf
-├        ├─ Roboto-LightItalic.ttf
-├        ├─ Roboto-Medium.ttf
-├        ├─ Roboto-MediumItalic.ttf
-├        ├─ Roboto-Regular.ttf
-├        ├─ Roboto-This.ttf
-├        └─ Roboto-ThinItalic.ttf
-└─Images/                                      # Images used on the page.
-├    ├─ contact-page-image.jpg
-├    ├─ gallery1.jpg
-├    ├─ gallery2.jpg
-├    ├─ gallery3.jpg
-├    ├─ gallery4.jpg
-├    ├─ gallery5.jpg
-├    ├─ gallery6.jpg
-├    ├─ gallery7.jpg
-├    ├─ gallery8.jpg
-├    └─ hero-image.jpg
+└─Images/                                     # Images used on the page.
 └─Original-Design-Documentation/              # The reference images and design document supplied at the start of the project.
-├    ├─ About.png
-├    ├─ Contact.png
-├    ├─ Home.png
-├    ├─ Portfolio.png
-├    ├─ Services.png
-├    └─ Summary of page design.txt
 └─Photos-of-final-product/                    # Photos of the final design of each web page I had created for the project.
-├    ├─ About.png
-├    ├─ Contact.png
-├    ├─ Portfolio.png
-├    ├─ Services.png
-├    └─ index.png
-├─ About.html                                # Page about the client Nova.
-├─ Contact.html                              # Contact Form page.
-├─ Portfolio.html                            # Page of portfolio images.
+├─ About.html                                 # Page about the client Nova.
+├─ Contact.html                               # Contact Form page.
+├─ Portfolio.html                             # Page of portfolio images.
 ├─ README.md
-├─ Services.html                             # Page detailing services offered.
-├─ index.html                                # Landing page.
-└─ style.css                                 # Styling for the site.
+├─ Services.html                              # Page detailing services offered.
+├─ index.html                                 # Landing page.
+└─ style.css                                  # Styling for the site.
 ```
